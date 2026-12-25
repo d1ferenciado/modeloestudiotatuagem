@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tinta Crua — Estúdio de Tatuagem</title>
+<meta name="claude:search" content="Modelo de site de uma página para um estúdio de tatuagem, com visual urbano escuro. Tem portfólio filtrável por Realismo, Old School e Blackwork, perfis de tatuadores, perguntas frequentes, cuidados e formulário de orçamento pelo WhatsApp.">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800;900&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#100f0e;--alt:#191715;--ink:#ece5d8;--dim:#a39c90;--red:#e8452c;--gold:#e3a72f;--teal:#2f8f83;--line:#38332e}
+*,*:before,*:after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:calc(64px + env(safe-area-inset-top,0px))}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 "Instrument Sans",system-ui,sans-serif}
+body:before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+h1,h2,h3,.logo{font-family:"Big Shoulders Display",Impact,sans-serif;font-weight:900;line-height:.95;margin:0}
+h1{font-size:clamp(4rem,15vw,11rem)}h2{font-size:clamp(2.6rem,7vw,4.5rem);margin-bottom:24px}h3{font-size:1.8rem}
+a{color:inherit}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--bg);border-bottom:1px solid var(--line);display:flex;gap:18px;align-items:center;padding:14px 5vw;overflow-x:auto;white-space:nowrap}
+nav a{text-decoration:none;font-size:.95rem}.logo{font-size:1.7rem;margin-right:auto}
+section{padding:80px 5vw;content-visibility:auto;contain-intrinsic-size:auto 700px}
+section:nth-of-type(even){background:var(--alt)}
+.hero{content-visibility:visible;min-height:82vh;display:flex;flex-direction:column;justify-content:flex-end;position:relative;overflow:hidden;background:radial-gradient(circle at 80% 25%,#e8452c55,transparent 40%),radial-gradient(circle at 60% 70%,#2f8f8340,transparent 45%),var(--bg)}
+.hero video,.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.45}
+.hero>div{position:relative}.hero p{max-width:46ch;font-size:1.15rem}
+.btn{display:inline-block;background:var(--red);color:#100f0e;font:600 1rem "Instrument Sans",sans-serif;border:0;padding:15px 28px;text-decoration:none;cursor:pointer;box-shadow:5px 5px 0 var(--ink)}
+.btn:active{transform:translate(3px,3px);box-shadow:2px 2px 0 var(--ink)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.filters button{background:none;color:var(--ink);border:1px solid var(--line);padding:9px 18px;font:inherit;cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}
+figure{margin:0;aspect-ratio:4/5;position:relative;border:6px solid var(--ink);overflow:hidden;background:var(--c);display:grid;place-items:center}
+figure[hidden]{display:none}
+figure b{font:900 6rem "Big Shoulders Display",Impact,sans-serif;color:#ece5d8;opacity:.85}
+figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+figcaption{position:absolute;bottom:0;left:0;right:0;background:#100f0eee;padding:8px 12px;font-size:.9rem;z-index:1}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:32px}
+.artist{border-top:8px solid var(--c);padding-top:16px}.artist a{font-weight:600;color:var(--gold)}
+details{border-bottom:1px solid var(--line);padding:14px 0}summary{cursor:pointer;font-weight:600}
+li{margin-bottom:8px}
+form{display:grid;gap:14px}
+label{display:grid;gap:5px;font-weight:600}
+input,select,textarea{width:100%;background:var(--bg);color:var(--ink);border:1px solid var(--line);padding:12px;font:inherit}
+.btn.full{width:100%}
+address{font-style:normal}
+#ok{border:2px dashed var(--gold);padding:16px;margin-top:20px}
+footer{padding:32px 5vw;border-top:1px solid var(--line);color:var(--dim)}
+@media(max-width:600px){nav .opt{display:none}.grid{grid-template-columns:1fr 1fr;gap:8px}figure{border-width:3px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav aria-label="Principal"><a class="logo" href="#inicio">Tinta Crua</a><a href="#portfolio">Portfólio</a><a class="opt" href="#artistas">Artistas</a><a class="opt" href="#cuidados">Cuidados</a><a href="#contato">Orçamento</a></nav>
+
+<header></header>
+<main>
+<section class="hero" id="inicio">
+<!-- Coloque aqui sua mídia: <video autoplay muted loop playsinline poster="capa.webp"><source src="tattoo.mp4" type="video/mp4"></video> ou <img src="hero.webp" alt="Tatuador trabalhando"> -->
+<div>
+<h1>Sua pele,<br>sua história.</h1>
+<p>Arte autoral, material descartável e biossegurança levada a sério. Estúdio em Uberlândia, com hora marcada.</p>
+<a class="btn" href="#contato">Faça seu Orçamento</a>
+</div>
+</section>
+
+<section id="portfolio">
+<h2>Portfólio</h2>
+<div class="filters" role="group" aria-label="Filtrar por estilo">
+<button aria-pressed="true" data-f="todos">Todos</button><button aria-pressed="false" data-f="Realismo">Realismo</button><button aria-pressed="false" data-f="Old School">Old School</button><button aria-pressed="false" data-f="Blackwork">Blackwork</button>
+</div>
+<div class="grid" id="grid"></div>
+</section>
+
+<section id="artistas">
+<h2>Artistas</h2>
+<div class="cols">
+<article class="artist" style="--c:var(--teal)"><h3>Marina Costa</h3><p>Realismo em preto e cinza e colorido. Retratos, animais e flores com profundidade.</p><a href="https://instagram.com/" target="_blank" rel="noopener">Instagram de Marina</a></article>
+<article class="artist" style="--c:var(--red)"><h3>Diego “Navalha” Reis</h3><p>Old School: traço grosso, cores sólidas, andorinhas, panteras e punhais.</p><a href="https://instagram.com/" target="_blank" rel="noopener">Instagram de Diego</a></article>
+<article class="artist" style="--c:var(--ink)"><h3>Rafa Nunes</h3><p>Blackwork: preto chapado, geometria, pontilhismo e coberturas.</p><a href="https://instagram.com/" target="_blank" rel="noopener">Instagram de Rafa</a></article>
+</div>
+</section>
+
+<section id="cuidados">
+<h2>Cuidados e dúvidas</h2>
+<div class="cols">
+<div><h3>Antes da sessão</h3><ul><li>Durma bem e coma antes de vir.</li><li>Não beba álcool nas 24 horas anteriores.</li><li>Evite sol forte na área e não vá com a pele irritada ou queimada.</li><li>Avise sobre alergias, gravidez, amamentação, doenças ou remédios em uso.</li></ul></div>
+<div><h3>Depois da sessão</h3><ul><li>Siga o tempo do curativo indicado pelo artista.</li><li>Lave com as mãos limpas, água e sabonete neutro, e seque sem esfregar.</li><li>Passe uma camada fina da pomada recomendada.</li><li>Não coce nem arranque casquinhas. Evite sol, piscina e mar até cicatrizar.</li><li>Febre, pus, vermelhidão que se espalha ou dor que piora: procure um médico.</li></ul></div>
+<div><h3>Perguntas frequentes</h3>
+<details><summary>Dói muito?</summary><p>Depende do local e da sua sensibilidade. Costelas, pés e mãos costumam doer mais.</p></details>
+<details><summary>Qual a idade mínima?</summary><p>Atendemos somente maiores de 18 anos, com documento com foto.</p></details>
+<details><summary>Como funciona o pagamento?</summary><p>Um sinal reserva a data. O restante é pago no dia, em Pix ou cartão.</p></details>
+<details><summary>Fazem cobertura?</summary><p>Sim. Envie o pedido e combine uma avaliação presencial.</p></details>
+</div>
+</div>
+</section>
+
+<section id="contato">
+<h2>Faça seu orçamento</h2>
+<div class="cols">
+<form id="form">
+<label>Nome<input name="nome" required autocomplete="name"></label>
+<label>Ideia do desenho<textarea name="ideia" rows="4" required placeholder="O que você quer tatuar? Cores, referências, significado"></textarea></label>
+<label>Estilo<select name="estilo"><option>Ainda não sei</option><option>Realismo</option><option>Old School</option><option>Blackwork</option></select></label>
+<label>Tamanho aproximado<select name="tamanho" required><option value="">Escolha</option><option>Pequena (até 5 cm)</option><option>Média (6 a 15 cm)</option><option>Grande (16 a 30 cm)</option><option>Fechamento</option></select></label>
+<label>Local do corpo<input name="local" required placeholder="Ex.: antebraço direito"></label>
+<button class="btn full">Preparar orçamento</button>
+</form>
+<div>
+<h3>Onde estamos</h3>
+<address><p>Rua Exemplo, 000, Centro<br>Uberlândia, MG<br>Terça a sábado, das 10h às 19h</p></address>
+<div id="ok" hidden aria-live="polite"><p>Pedido pronto. Falta só enviar pelo WhatsApp; anexe lá suas referências.</p><a class="btn" id="wa" target="_blank" rel="noopener">Enviar pelo WhatsApp</a></div>
+</div>
+</div>
+</section>
+</main>
+<footer>Tinta Crua, estúdio de tatuagem. Modelo demonstrativo.</footer>
+
+<script>
+const WHATSAPP="5534000000000"; // troque pelo número do estúdio
+// Para usar fotos reais, preencha o 4º campo com o caminho (WebP, ~600px de largura)
+const obras=[
+["Retrato","Realismo","#3d4a48",""],["Pantera","Old School","#b23a28",""],["Mandala","Blackwork","#24211e",""],["Leão","Realismo","#5a4a3a",""],
+["Andorinha","Old School","#1f6a62",""],["Serpente","Blackwork","#34302b",""],["Peônia","Realismo","#6b3a45",""],["Punhal","Old School","#a9761c",""],["Geométrico","Blackwork","#1b1a19",""]];
+const grid=document.getElementById("grid");
+grid.innerHTML=obras.map(([n,e,c,f])=>`<figure data-e="${e}" style="--c:${c}"><b aria-hidden="true">${n[0]}</b>${f?`<img src="${f}" alt="Tatuagem ${n}, estilo ${e}" loading="lazy" decoding="async" width="600" height="750">`:""}<figcaption>${n}, ${e}</figcaption></figure>`).join("");
+const botoes=document.querySelectorAll(".filters button");
+botoes.forEach(b=>b.onclick=()=>{botoes.forEach(x=>x.setAttribute("aria-pressed",x===b));grid.querySelectorAll("figure").forEach(f=>f.hidden=b.dataset.f!=="todos"&&f.dataset.e!==b.dataset.f)});
+const ok=document.getElementById("ok");
+document.getElementById("form").onsubmit=e=>{e.preventDefault();const d=new FormData(e.target);
+const msg=`Olá! Quero um orçamento.\nNome: ${d.get("nome")}\nIdeia: ${d.get("ideia")}\nEstilo: ${d.get("estilo")}\nTamanho: ${d.get("tamanho")}\nLocal: ${d.get("local")}`;
+document.getElementById("wa").href=`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msg)}`;ok.hidden=false;ok.scrollIntoView({block:"nearest"})};
+</script>
+</body>
+</html>
